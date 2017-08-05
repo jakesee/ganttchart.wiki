@@ -1,11 +1,11 @@
-*Project Description*
+# Project Description
 This .NET class library project provides a C# Winforms UserControl that draws a gantt chart. This project was developed as part of a report writing task in order to draw some simple gantt charts to show project schedules.
 
 Please let me know if you use this in your project, if not, do feedback what missing or lacking features caused you to decide against using this control. Thanks for helping to improve the control.
 
-[image:http://img.shields.io/badge/project%20status-stable and respond to queries-green.svg?style=flat] [image:http://img.shields.io/badge/license-MIT-red.svg?style=flat]
+![](http://img.shields.io/badge/project%20status-stable and respond to queries-green.svg?style=flat) ![](image:http://img.shields.io/badge/license-MIT-red.svg?style=flat)
 
-*Features*
+# Features
 * Time unit independant data structure specification
 * Single tasks, grouped tasks, precedent/dependant tasks, split tasks, tagged resources 
 * Printing respects page margin, orientation and multiple pages per page
@@ -16,10 +16,10 @@ Please let me know if you use this in your project, if not, do feedback what mis
  
 _Feature requests and bug reports are welcomed through discussion page. Thank you for your contributions._
 
-*Download*
+# Download
 Download includes an example application to show how the control can be used.
 
-*Documentation*
-Jump directly to the [url:doxygen documentation|http://www.jakesee.com/docs/ganttchart], or visit my [url:blog|http://www.jakesee.com/net-c-winforms-gantt-chart-control/] for more information. (Please make sure you are reading the updated versions while I try to keep up, thanks.)
+# Documentation
+Jump directly to the [url:doxygen documentation|http://www.jakesee.com/docs/ganttchart], or visit my [blog](http://www.jakesee.com/net-c-winforms-gantt-chart-control/) for more information. (Please make sure you are reading the updated versions while I try to keep up, thanks.)
 
-[image:http://www.jakesee.com/codeplex/ganttchart.jpg]
+![Winforms Gantt Chart screenshot](http://www.jakesee.com/codeplex/ganttchart.jpg)
