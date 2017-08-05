@@ -3,7 +3,7 @@ This .NET class library project provides a C# Winforms UserControl that draws a 
 
 Please let me know if you use this in your project, if not, do feedback what missing or lacking features caused you to decide against using this control. Thanks for helping to improve the control.
 
-![](http://img.shields.io/badge/project%20status-stable and respond to queries-green.svg?style=flat) ![](image:http://img.shields.io/badge/license-MIT-red.svg?style=flat)
+![](http://img.shields.io/badge/project%20status-stable%20and%20respond%20to%20queries-green.svg?style=flat) ![](image:http://img.shields.io/badge/license-MIT-red.svg?style=flat)
 
 # Features
 * Time unit independant data structure specification
@@ -22,4 +22,4 @@ Download includes an example application to show how the control can be used.
 # Documentation
 Jump directly to the [url:doxygen documentation|http://www.jakesee.com/docs/ganttchart], or visit my [blog](http://www.jakesee.com/net-c-winforms-gantt-chart-control/) for more information. (Please make sure you are reading the updated versions while I try to keep up, thanks.)
 
-![Winforms Gantt Chart screenshot](http://www.jakesee.com/codeplex/ganttchart.jpg)
+![](http://www.jakesee.com/codeplex/ganttchart.jpg)
