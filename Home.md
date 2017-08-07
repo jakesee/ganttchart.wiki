@@ -1,4 +1,4 @@
-> **Announcement**: This page is still in progress, please bear with me while I update the project wiki and get things organised. I will also be updating the control from 2012 and address some of the most requested feature requests such as timeline support for hours and minutes, and aligning tasks to the column lines.
+> **Announcement**: This entire wiki is still in progress, please bear with me while I update the project wiki and get things organised. I will also be updating the control from 2012 and address some of the most requested feature requests such as timeline support for hours and minutes, and aligning tasks to the column lines.
 
 # Project Description
 This .NET class library project provides a C# Winforms UserControl that draws a gantt chart. This project was developed as part of a report writing task in order to draw some simple gantt charts to show project schedules.
