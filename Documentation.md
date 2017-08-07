@@ -1,6 +1,4 @@
-# Documentation
-
-You can go directly to [doxygen documentation](http://www.jakesee.com/docs/ganttchart) or visit my [blog](http://www.jakesee.com/net-c-winforms-gantt-chart-control) for further information.
+> You can go directly to [doxygen documentation](http://www.jakesee.com/docs/ganttchart) or visit my [blog](http://www.jakesee.com/net-c-winforms-gantt-chart-control) for further information.
 
 _Version 1.1, 1.2, 1.3_
 
